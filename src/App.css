@@ -1,0 +1,38 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 20px;
+}
+
+.form input, .rgb_result {
+  box-sizing: border-box;
+  width: 250px;
+  min-height: 40px;
+  padding: 10px;
+
+  font-size: 1em;
+  text-align: center;
+}
+
+.form input {
+  color: black;
+  border: 1px solid white;
+  background-color: white;
+  outline: none;
+}
+
+.form input:focus {
+  border: 1px solid royalblue;
+}
+
+.rgb_result {
+  background-color: rgba(0, 0, 0, 0.5);
+}
